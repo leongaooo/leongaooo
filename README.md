@@ -55,6 +55,16 @@ I bridge engineering architecture, frontend engineering, Web3D visualization, an
 
 ---
 
+### 🚀 Featured
+
+[**码探 CodeDigger**](https://github.com/leongaooo/codedigger) — a read-only codebase agent: ask a codebase in Chinese, every conclusion lands on a real file and line, and it says "I can't confirm" instead of inventing citations.
+
+<a href="https://www.leongao.me/codedigger/"><img src="https://raw.githubusercontent.com/leongaooo/codedigger/main/docs/screenshots/answer.jpg" alt="CodeDigger — answer card with agent trace and line-level citations" width="820" /></a>
+
+<sub><b>Live demo</b> → https://www.leongao.me/codedigger/ &nbsp;·&nbsp; <b>Source</b> → https://github.com/leongaooo/codedigger &nbsp;·&nbsp; TypeScript · SQLite FTS5 · llama.cpp</sub>
+
+---
+
 ### 🌟 Philosophy
 
 > "The best way to predict the future is to create it." — Alan Kay
