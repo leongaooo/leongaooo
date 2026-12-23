@@ -4,6 +4,9 @@
 
 <h1 align="center">Leon Gao</h1>
 
+<p align="center">
+  <b>AI Builder</b> &nbsp;·&nbsp; <b>System Design</b> &nbsp;·&nbsp; <b>Product Manager</b>
+</p>
 
 <p align="center">
   I build the layer between a model and a shipped product — architecture, agent infrastructure,<br/>
@@ -15,28 +18,6 @@
   <a href="https://codedigger.leongao.me">CodeDigger</a> &nbsp;·&nbsp;
   <a href="https://aigraph.leongao.me">AI Graph</a>
 </p>
-
----
-
-<table width="100%">
-  <tr>
-    <td align="center" width="265" valign="top">
-      <h3>🤖</h3>
-      <b>AI Builder</b><br/>
-      <sub>agents · MCP · harness design</sub>
-    </td>
-    <td align="center" width="265" valign="top">
-      <h3>🏛</h3>
-      <b>System Design</b><br/>
-      <sub>architecture · boundaries · evidence</sub>
-    </td>
-    <td align="center" width="265" valign="top">
-      <h3>🎯</h3>
-      <b>Product Manager</b><br/>
-      <sub>scope · tradeoffs · ship or kill</sub>
-    </td>
-  </tr>
-</table>
 
 ---
 
