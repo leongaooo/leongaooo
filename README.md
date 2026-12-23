@@ -16,9 +16,9 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/leongaooo/leongaooo/main/assets/badges/ai-builder.png" width="112" alt="AI Builder" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/leongaooo/leongaooo/main/assets/badges/system-design.png" width="112" alt="System Design" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/leongaooo/leongaooo/main/assets/badges/product-manager.png" width="112" alt="Product Manager" />
+  <img src="https://raw.githubusercontent.com/leongaooo/leongaooo/main/assets/badges/ai-builder.png" width="132" alt="AI Builder" />&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/leongaooo/leongaooo/main/assets/badges/system-design.png" width="132" alt="System Design" />&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/leongaooo/leongaooo/main/assets/badges/product-manager.png" width="132" alt="Product Manager" />
 </p>
 
 ---
