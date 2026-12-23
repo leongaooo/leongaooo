@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/leongaooo/leongaooo/main/assets/hero.png" width="100%" alt="Leon Gao — terrain of systems, agents and product" />
-</p>
-
 <h1 align="center">Leon Gao</h1>
 
 <p align="center">
@@ -19,17 +15,17 @@
   <a href="https://aigraph.leongao.me">AI Graph</a>
 </p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/leongaooo/leongaooo/main/assets/badges/ai-builder.png" width="112" alt="AI Builder" />&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/leongaooo/leongaooo/main/assets/badges/system-design.png" width="112" alt="System Design" />&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/leongaooo/leongaooo/main/assets/badges/product-manager.png" width="112" alt="Product Manager" />
+</p>
+
 ---
 
 ### 🤖 AI Builder
 
 I build agents that stay honest. **[CodeDigger](https://github.com/leongaooo/codedigger)** answers questions about a codebase in Chinese and puts every conclusion on a real file and line — and says "I can't confirm" instead of inventing a citation. **[intent-memory](https://github.com/leongaooo/intent-memory)** keeps decisions with their reason, scope and exceptions, so a stored rule is never applied where it does not hold.
-
-<p align="center">
-  <a href="https://codedigger.leongao.me/"><img src="https://raw.githubusercontent.com/leongaooo/codedigger/main/docs/screenshots/answer.jpg" alt="CodeDigger — answer card with agent trace and line-level citations" width="620" /></a>
-  <br/>
-  <sub>CodeDigger — answer card with agent trace and line-level citations · <a href="https://codedigger.leongao.me/">live demo</a></sub>
-</p>
 
 ### 🏛 System Design
 
