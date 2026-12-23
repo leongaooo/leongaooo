@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/leongaooo/leongaooo/main/assets/hero.jpg" width="100%" alt="Leon Gao — terrain of systems, agents and product" />
+</p>
+
 <h1 align="center">Leon Gao</h1>
 
 <p align="center">
