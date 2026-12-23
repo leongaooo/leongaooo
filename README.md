@@ -21,19 +21,19 @@
 
 ---
 
-<table>
+<table width="100%">
   <tr>
-    <td align="center" valign="top">
+    <td align="center" width="33%" valign="top">
       <h3>🤖</h3>
       <b>AI Builder</b><br/>
       <sub>agents · MCP · harness design</sub>
     </td>
-    <td align="center" valign="top">
+    <td align="center" width="33%" valign="top">
       <h3>🏛</h3>
       <b>System Design</b><br/>
       <sub>architecture · boundaries · evidence</sub>
     </td>
-    <td align="center" valign="top">
+    <td align="center" width="34%" valign="top">
       <h3>🎯</h3>
       <b>Product Manager</b><br/>
       <sub>scope · tradeoffs · ship or kill</sub>
