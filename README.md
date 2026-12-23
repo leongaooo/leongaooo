@@ -1,24 +1,15 @@
-<h1 align="center">Leon Gao</h1>
-
 <p align="center">
-  <b>AI Builder</b> &nbsp;·&nbsp; <b>System Design</b> &nbsp;·&nbsp; <b>Product Manager</b>
+  <img src="https://raw.githubusercontent.com/leongaooo/leongaooo/main/assets/hero.jpg" width="100%" alt="Leon Gao — AI Builder · System Design · Product Manager" />
 </p>
 
-<p align="center">
-  I build the layer between a model and a shipped product — architecture, agent infrastructure,<br/>
-  and the product judgment that decides what is worth building at all.
-</p>
+I build the layer between a model and a shipped product — architecture, agent infrastructure, and the product judgment that decides what is worth building at all.
 
-<p align="center">
-  <a href="https://www.leongao.me">leongao.me</a> &nbsp;·&nbsp;
-  <a href="https://codedigger.leongao.me">CodeDigger</a> &nbsp;·&nbsp;
-  <a href="https://aigraph.leongao.me">AI Graph</a>
-</p>
+[leongao.me](https://www.leongao.me) &nbsp;·&nbsp; [CodeDigger](https://codedigger.leongao.me) &nbsp;·&nbsp; [AI Graph](https://aigraph.leongao.me)
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/leongaooo/leongaooo/main/assets/badges/ai-builder.png" width="132" alt="AI Builder" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/leongaooo/leongaooo/main/assets/badges/system-design.png" width="132" alt="System Design" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/leongaooo/leongaooo/main/assets/badges/product-manager.png" width="132" alt="Product Manager" />
+<p>
+  <img src="https://raw.githubusercontent.com/leongaooo/leongaooo/main/assets/badges/ai-builder.png" width="120" alt="AI Builder" />&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/leongaooo/leongaooo/main/assets/badges/system-design.png" width="120" alt="System Design" />&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/leongaooo/leongaooo/main/assets/badges/product-manager.png" width="120" alt="Product Manager" />
 </p>
 
 ---
