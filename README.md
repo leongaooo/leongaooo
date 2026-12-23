@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/leongaooo/leongaooo/main/assets/hero.jpg" width="100%" alt="Leon Gao — terrain of systems, agents and product" />
+  <img src="https://raw.githubusercontent.com/leongaooo/leongaooo/main/assets/hero.png" width="100%" alt="Leon Gao — terrain of systems, agents and product" />
 </p>
 
 <h1 align="center">Leon Gao</h1>
