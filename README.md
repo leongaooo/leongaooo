@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/leongaooo/leongaooo/main/assets/hero.jpg" width="100%" alt="Leon Gao — AI Builder · System Design · Product Manager" />
+  <picture>
+    <source srcset="https://raw.githubusercontent.com/leongaooo/leongaooo/main/assets/hero.webp" type="image/webp" />
+    <img src="https://raw.githubusercontent.com/leongaooo/leongaooo/main/assets/hero.jpg" width="100%" height="675" alt="Leon Gao — AI Builder · System Design · Product Manager" />
+  </picture>
 </p>
 
 I build the layer between a model and a shipped product — architecture, agent infrastructure, and the product judgment that decides what is worth building at all.
