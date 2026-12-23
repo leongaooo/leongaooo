@@ -34,11 +34,19 @@ I bridge engineering architecture, frontend engineering, Web3D visualization, an
 ![UI/UX Design](https://img.shields.io/badge/UI%2FUX%20Design-FF9F43?style=flat&logo=figma&logoColor=white)
 ![Responsive Design](https://img.shields.io/badge/Responsive%20Design-10AC84?style=flat&logo=css3&logoColor=white)
 
-#### ⚡ Frontend Frameworks
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat&logo=vue.js&logoColor=white)
-![Nuxt](https://img.shields.io/badge/Nuxt-00C58E?style=flat&logo=nuxt.js&logoColor=white)
+#### ⚡ Frontend
+
+One frontend core, five runtimes — the same architecture and design language, shipped to every surface a product actually runs on.
+
+**🌐 Web** &nbsp;![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white) ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat&logo=vue.js&logoColor=white) ![Nuxt](https://img.shields.io/badge/Nuxt-00C58E?style=flat&logo=nuxt&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
+
+**🪟 Windows** &nbsp;![Wails](https://img.shields.io/badge/Wails-DF0000?style=flat&logo=wails&logoColor=white) ![Tauri](https://img.shields.io/badge/Tauri-24C8D8?style=flat&logo=tauri&logoColor=white) ![Electron](https://img.shields.io/badge/Electron-47848F?style=flat&logo=electron&logoColor=white)
+
+**🤖 Android** &nbsp;![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white) ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat&logo=jetpackcompose&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
+
+**🍎 iOS** &nbsp;![Swift](https://img.shields.io/badge/Swift-F05138?style=flat&logo=swift&logoColor=white) ![SwiftUI](https://img.shields.io/badge/SwiftUI-0D96F6?style=flat&logo=swift&logoColor=white) ![React Native](https://img.shields.io/badge/React%20Native-61DAFB?style=flat&logo=react&logoColor=white)
+
+**⌨️ TUI** &nbsp;![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white) ![Ratatui](https://img.shields.io/badge/Ratatui-FF7B00?style=flat&logo=ratatui&logoColor=white)
 
 #### 🎯 Web3D & Visualization
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat&logo=three.js&logoColor=white)
