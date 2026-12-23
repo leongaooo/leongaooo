@@ -6,12 +6,6 @@ I build the layer between a model and a shipped product — architecture, agent 
 
 [leongao.me](https://www.leongao.me) &nbsp;·&nbsp; [CodeDigger](https://codedigger.leongao.me) &nbsp;·&nbsp; [AI Graph](https://aigraph.leongao.me)
 
-<p>
-  <img src="https://raw.githubusercontent.com/leongaooo/leongaooo/main/assets/badges/ai-builder.png" width="120" alt="AI Builder" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/leongaooo/leongaooo/main/assets/badges/system-design.png" width="120" alt="System Design" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/leongaooo/leongaooo/main/assets/badges/product-manager.png" width="120" alt="Product Manager" />
-</p>
-
 ---
 
 ### 🤖 AI Builder
