@@ -1,42 +1,76 @@
-<h1 align="center">Hi there 👋, I'm Leon Gao</h1>
+<h1 align="center">Leon Gao</h1>
 
 <p align="center">
-  <b>System Designer • AI-Coding Architect • Harness Driver Designer</b>
+  <b>AI Builder</b> &nbsp;·&nbsp; <b>System Design</b> &nbsp;·&nbsp; <b>Product Manager</b>
 </p>
 
 <p align="center">
-  🔥 Full-stack Engineer | 🚀 Web3D Explorer | 🌍 AI Application Architect
+  I build the layer between a model and a shipped product — architecture, agent infrastructure,<br/>
+  and the product judgment that decides what is worth building at all.
 </p>
 
 <p align="center">
-Focus on system architecture, AI coding infrastructure, harness-driven design, and high-performance web applications.
+  <a href="https://www.leongao.me">leongao.me</a> &nbsp;·&nbsp;
+  <a href="https://codedigger.leongao.me">CodeDigger</a> &nbsp;·&nbsp;
+  <a href="https://aigraph.leongao.me">AI Graph</a>
 </p>
 
 ---
 
-### 🧠 Who I Am
-
-I design **scalable system architectures**, build **AI-assisted coding infrastructure**, and specialize in **harness-driven framework design**.
-I bridge engineering architecture, frontend engineering, Web3D visualization, and AI tooling to create reliable, efficient, and developer-friendly systems.
+<table>
+  <tr>
+    <td align="center" width="33%" valign="top">
+      <h3>🤖 AI Builder</h3>
+      <sub>agents · MCP · harness design</sub>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <h3>🏛 System Design</h3>
+      <sub>architecture · boundaries · evidence</sub>
+    </td>
+    <td align="center" width="34%" valign="top">
+      <h3>🎯 Product Manager</h3>
+      <sub>scope · tradeoffs · ship or kill</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
-### 🧰 Tech & Architecture Stack
+### 🤖 AI Builder
 
-#### 🧬 System & AI-Coding Architecture
-![System Design](https://img.shields.io/badge/System%20Design-FF6B6B?style=flat&logo=architecture&logoColor=white)
-![AI Coding](https://img.shields.io/badge/AI--Coding%20Architecture-5B5BF7?style=flat&logo=openai&logoColor=white)
-![Harness Driver Design](https://img.shields.io/badge/Harness%20Driver%20Design-00B894?style=flat&logo=code&logoColor=white)
-![Microservices](https://img.shields.io/badge/Microservices-00B894?style=flat&logo=docker&logoColor=white)
-![API Design](https://img.shields.io/badge/API%20Design-FD79A8?style=flat&logo=api&logoColor=white)
+I build agents that stay honest. **[CodeDigger](https://github.com/leongaooo/codedigger)** answers questions about a codebase in Chinese and puts every conclusion on a real file and line — and says "I can't confirm" instead of inventing a citation. **[intent-memory](https://github.com/leongaooo/intent-memory)** keeps decisions with their reason, scope and exceptions, so a stored rule is never applied where it does not hold.
 
-#### 🎨 Design & Engineering
-![UI/UX Design](https://img.shields.io/badge/UI%2FUX%20Design-FF9F43?style=flat&logo=figma&logoColor=white)
-![Responsive Design](https://img.shields.io/badge/Responsive%20Design-10AC84?style=flat&logo=css3&logoColor=white)
+<p align="center">
+  <a href="https://codedigger.leongao.me/"><img src="https://raw.githubusercontent.com/leongaooo/codedigger/main/docs/screenshots/answer.jpg" alt="CodeDigger — answer card with agent trace and line-level citations" width="620" /></a>
+  <br/>
+  <sub>CodeDigger — answer card with agent trace and line-level citations · <a href="https://codedigger.leongao.me/">live demo</a></sub>
+</p>
 
-#### ⚡ Frontend
+### 🏛 System Design
 
-One frontend core, five runtimes — the same architecture and design language, shipped to every surface a product actually runs on.
+I design systems around what they refuse to do: read-only by default, single-use grants at the action boundary, an evidence chain instead of trust. The constraints are not the tax on the product — they are the product.
+
+`architecture` &nbsp;`API design` &nbsp;`access control` &nbsp;`data pipelines`
+
+### 🎯 Product Manager
+
+I turn a vague ask into a scoped, shipped thing: cut the feature list, define what "done" means, then hold the build to it. Shipped solo this way — a read-only code agent, an agent memory, a 67★ Cesium toolkit, an Android tool, a Tauri desktop app.
+
+`scoping` &nbsp;`roadmap` &nbsp;`PRD` &nbsp;`release`
+
+---
+
+### 🚀 Selected Work
+
+- **[CodeDigger](https://github.com/leongaooo/codedigger)** — read-only codebase agent; every answer lands on a real file and line · `TypeScript` · `SQLite FTS5` · `llama.cpp`
+- **[intent-memory](https://github.com/leongaooo/intent-memory)** — agent memory of judgments, with reason, scope and exceptions · `Python` · `MCP`
+- **[cesium-kit](https://github.com/leongaooo/cesium-kit)** — Cesium component toolkit published to npm · `TypeScript` · `Cesium`
+- **[tapflow 循迹](https://github.com/leongaooo/tapflow)** — Android gesture recorder that replays your taps, offline, no root · `Android` · `Accessibility`
+- **[proxy-manager](https://github.com/leongaooo/proxy-manager)** — desktop proxy manager for Windows and macOS · `Tauri 2` · `Vue 3` · `Rust`
+
+---
+
+### 🧱 Where it runs
 
 **🌐 Web** &nbsp;![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white) ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat&logo=vue.js&logoColor=white) ![Nuxt](https://img.shields.io/badge/Nuxt-00C58E?style=flat&logo=nuxt&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
 
@@ -48,41 +82,11 @@ One frontend core, five runtimes — the same architecture and design language, 
 
 **⌨️ TUI** &nbsp;![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white) ![Ratatui](https://img.shields.io/badge/Ratatui-FF7B00?style=flat&logo=ratatui&logoColor=white)
 
-#### 🎯 Web3D & Visualization
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat&logo=three.js&logoColor=white)
-![WebGL](https://img.shields.io/badge/WebGL-990000?style=flat&logo=webgl&logoColor=white)
-![Canvas](https://img.shields.io/badge/Canvas-FF6B6B?style=flat&logo=html5&logoColor=white)
-![ECharts](https://img.shields.io/badge/ECharts-AA344D?style=flat&logo=apache-echarts&logoColor=white)
-
-#### 🔧 Core Languages & Tools
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+<sub>Core: TypeScript · Go · Rust · Python &nbsp;|&nbsp; 3D and visualization: Three.js, WebGL, ECharts</sub>
 
 ---
-
-### 🚀 Featured
-
-[**码探 CodeDigger**](https://github.com/leongaooo/codedigger) — a read-only codebase agent: ask a codebase in Chinese, every conclusion lands on a real file and line, and it says "I can't confirm" instead of inventing citations.
-
-<a href="https://codedigger.leongao.me/"><img src="https://raw.githubusercontent.com/leongaooo/codedigger/main/docs/screenshots/answer.jpg" alt="CodeDigger — answer card with agent trace and line-level citations" width="820" /></a>
-
-<sub><b>Live demo</b> → https://codedigger.leongao.me/ &nbsp;·&nbsp; <b>Source</b> → https://github.com/leongaooo/codedigger &nbsp;·&nbsp; TypeScript · SQLite FTS5 · llama.cpp</sub>
-
----
-
-### 🌟 Philosophy
 
 > "The best way to predict the future is to create it." — Alan Kay
-
-I believe code is architecture, and architecture is art.
-I build systems that are **clean, extensible, and harnessable**, turning complex ideas into reliable engineering solutions.
-
-Let's build the future of AI coding & system architecture together 🚀
-
----
 
 <div align="center">
   <img src="https://github-readme-streak-stats-eight.vercel.app/?user=leongaooo&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D&card_width=450" alt="GitHub Streak" />
