@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source srcset="https://raw.githubusercontent.com/leongaooo/leongaooo/main/assets/hero.webp" type="image/webp" />
-    <img src="https://raw.githubusercontent.com/leongaooo/leongaooo/main/assets/hero.jpg" width="100%" height="675" alt="Leon Gao — AI Builder · System Design · Product Manager" />
+    <img src="https://raw.githubusercontent.com/leongaooo/leongaooo/main/assets/hero.jpg" width="100%" alt="Leon Gao — AI Builder · System Design · Product Manager" />
   </picture>
 </p>
 
